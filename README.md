@@ -24,7 +24,7 @@ pip install twilio
 
 ## الكلمات اللي بتضيفها
 
-**16849 عنصراً عربياً** (الدوال: 16834، الثوابت: 15).
+**16842 عنصراً عربياً** (الدوال: 16827، الثوابت: 15).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -1038,13 +1038,6 @@ pip install twilio
 | `توليو_ريست_أرقام_ف_2_هوستيد_رقم_وردير_هوستيد_رقم_وردير_ينستانك_فيتش_اسينك` | `twilio.rest.numbers.v2.hosted_number_order.HostedNumberOrderInstance.fetch_async` | دالة |
 | `توليو_ريست_أرقام_ف_2_هوستيد_رقم_وردير_هوستيد_رقم_وردير_ينستانك_فيتش_ويث_هتب_معلومات` | `twilio.rest.numbers.v2.hosted_number_order.HostedNumberOrderInstance.fetch_with_http_info` | دالة |
 | `توليو_ريست_أرقام_ف_2_هوستيد_رقم_وردير_هوستيد_رقم_وردير_ينستانك_فيتش_ويث_هتب_معلومات_اسينك` | `twilio.rest.numbers.v2.hosted_number_order.HostedNumberOrderInstance.fetch_with_http_info_async` | دالة |
-| `توليو_ريست_أرقام_ف_3_V3` | `twilio.rest.numbers.v3.V3` | دالة |
-| `توليو_ريست_أرقام_ف_3_هوستيد_رقم_وردير_هوستيد_رقم_وردير_قائمة` | `twilio.rest.numbers.v3.hosted_number_order.HostedNumberOrderList` | دالة |
-| `توليو_ريست_أرقام_ف_3_هوستيد_رقم_وردير_هوستيد_رقم_وردير_قائمة_إنشاء` | `twilio.rest.numbers.v3.hosted_number_order.HostedNumberOrderList.create` | دالة |
-| `توليو_ريست_أرقام_ف_3_هوستيد_رقم_وردير_هوستيد_رقم_وردير_قائمة_إنشاء_اسينك` | `twilio.rest.numbers.v3.hosted_number_order.HostedNumberOrderList.create_async` | دالة |
-| `توليو_ريست_أرقام_ف_3_هوستيد_رقم_وردير_هوستيد_رقم_وردير_قائمة_إنشاء_ويث_هتب_معلومات` | `twilio.rest.numbers.v3.hosted_number_order.HostedNumberOrderList.create_with_http_info` | دالة |
-| `توليو_ريست_أرقام_ف_3_هوستيد_رقم_وردير_هوستيد_رقم_وردير_قائمة_إنشاء_ويث_هتب_معلومات_اسينك` | `twilio.rest.numbers.v3.hosted_number_order.HostedNumberOrderList.create_with_http_info_async` | دالة |
-| `توليو_ريست_أرقام_ف_3_هوستيد_رقم_وردير_هوستيد_رقم_وردير_ينستانك` | `twilio.rest.numbers.v3.hosted_number_order.HostedNumberOrderInstance` | دالة |
 | `توليو_ريست_ابي_ابي` | `twilio.rest.api.Api` | دالة |
 | `توليو_ريست_ابي_ف_2010_V2010` | `twilio.rest.api.v2010.V2010` | دالة |
 | `توليو_ريست_ابي_ف_2010_اكاونت_ابليكاتيون_ابليكاتيون_باج` | `twilio.rest.api.v2010.account.application.ApplicationPage` | دالة |
